@@ -31,7 +31,7 @@ In the demo, the arrow disappears after ten minutes. That’s a guess. If I’m 
 
 I’d like to find out whether riders understand that trade-off. Here’s a quick way to try it yourself.
 
-1. [Download the portfolio ZIP](https://github.com/krsatyam90/product-portfolio/archive/refs/heads/main.zip), extract it and open `projects/before-the-fork/index.html` in a browser.
+1. [Download Before the Fork](https://github.com/krsatyam90/before-the-fork/archive/refs/heads/main.zip), extract it and open `index.html` in a browser.
 2. Move the slider from 3 to 11 minutes. Would you still want to see the old exit number?
 3. Reset and select **I need a step-free route**. The demo asks you to check with staff because it has no information about whether the lift is working.
 
